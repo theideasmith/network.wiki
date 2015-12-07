@@ -1,4 +1,5 @@
-On Sunday I discovered a novel method of describing a graph mathematically and generating it. The method which is described in short paper I sent to Dr. Czapla, allows one to define the graph in terms of a certain function Z which spits out the weight of the connection between Node i and Node n given some input parameters(see the paper for detail). Thus, directed and undirected graphs can be generated simply with the function Z. 
+## Wednesday, November 18
+On Sunday (November 15) I discovered a novel method of describing a graph mathematically and generating it. The method which is described in short paper I sent to Dr. Czapla, allows one to define the graph in terms of a certain function Z which spits out the weight of the connection between Node i and Node n given some input parameters(see the paper for detail). Thus, directed and undirected graphs can be generated simply with the function Z. 
 
 Because graphs can be defined mathematically, it is possible to observe the effect of small changes in Z's constants with respect to the properties of the resulting static graph and to the emergent network dynamics.
 
@@ -13,4 +14,3 @@ Collect and store data. Compare everything - look at all datapoints relative to 
 What are some behaviors to look for?
 
 + Spiking probability distribution across whole network over time
-+ Others. 
